@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jogos Digitais</title>
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #121214;
+            color: #eee;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background: #1f1f23;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #3a3a3f;
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            color: #61dafb;
+        }
+
+        nav a {
+            color: #eee;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #61dafb;
+        }
+
+        main {
+            flex: 1;
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+            gap: 25px;
+        }
+
+        .game-card {
+            background: #222228;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.7);
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+
+        .game-card:hover {
+            transform: scale(1.05);
+        }
+
+        .game-image {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .game-content {
+            padding: 15px 20px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .game-title {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+            color: #61dafb;
+        }
+
+        .game-description {
+            flex-grow: 1;
+            font-size: 0.95rem;
+            color: #ccc;
+            margin-bottom: 15px;
+        }
+
+        .btn-play {
+            align-self: flex-start;
+            background: #61dafb;
+            color: #121214;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: background 0.3s ease;
+        }
+
+        .btn-play:hover {
+            background: #21a1f1;
+        }
+
+        footer {
+            background: #1f1f23;
+            text-align: center;
+            padding: 15px;
+            border-top: 2px solid #3a3a3f;
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            nav {
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Jogos Digitais</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Jogos</a>
+            <a href="#">Sobre</a>
+            <a href="#">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Jogos em Destaque</h2>
+        <div class="games-grid">
+            <div class="game-card">
+                <img src="https://images.unsplash.com/photo-1606813908709-b24b9c7db109?auto=format&fit=crop&w=400&q=80" alt="Jogo A" class="game-image" />
+                <div class="game-content">
+                    <h3 class="game-title">Cyber Quest</h3>
+                    <p class="game-description">Explore um mundo futurista cheio de perigos e aventuras em Cyber Quest.</p>
+                    <a href="#" class="btn-play">Jogar</a>
+                </div>
+            </div>
+
+            <div class="game-card">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=400&q=80" alt="Jogo B" class="game-image" />
+                <div class="game-content">
+                    <h3 class="game-title">Fantasmas do Castelo</h3>
+                    <p class="game-description">Investigue mistérios e enfrente fantasmas nesse jogo de terror atmosférico.</p>
+                    <a href="#" class="btn-play">Jogar</a>
+                </div>
+            </div>
+
+            <div class="game-card">
+                <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=400&q=80" alt="Jogo C" class="game-image" />
+                <div class="game-content">
+                    <h3 class="game-title">Corrida Radical</h3>
+                    <p class="game-description">Sinta a adrenalina das corridas em alta velocidade com carros superpotentes.</p>
+                    <a href="#" class="btn-play">Jogar</a>
+                </div>
+            </div>
+
+            <div class="game-card">
+                <img src="https://images.unsplash.com/photo-1497493292307-31c376b6e479?auto=format&fit=crop&w=400&q=80" alt="Jogo D" class="game-image" />
+                <div class="game-content">
+                    <h3 class="game-title">Heróis da Galáxia</h3>
+                    <p class="game-description">Monte sua equipe e salve a galáxia em uma aventura épica de RPG espacial.</p>
+                    <a href="#" class="btn-play">Jogar</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2025 Jogos Digitais. Todos os direitos reservados.
+    </footer>
+</body>
+</html>
